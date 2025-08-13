@@ -19,7 +19,8 @@ const colors: Record<string, Color> = {
     transparent: 'transparent',
 
     // Dark Mode Theme Colors
-    productDark100: '#061B09',
+    // productDark100: '#061B09',
+    productDark100: 'black',
     productDark200: '#072419',
     productDark300: '#0A2E25',
     productDark400: '#1A3D32',

@@ -51,7 +51,7 @@ function AnimatedEmptyStateBackground() {
     return (
         <View style={StyleUtils.getReportWelcomeBackgroundContainerStyle()}>
             <Animated.Image
-                source={illustrations.EmptyStateBackgroundImage}
+                // source={illustrations.EmptyStateBackgroundImage}
                 style={[StyleUtils.getReportWelcomeBackgroundImageStyle(shouldUseNarrowLayout), animatedStyles]}
                 resizeMode={windowWidth > maxBackgroundWidth ? 'repeat' : 'cover'}
             />

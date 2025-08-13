@@ -179,11 +179,7 @@ function CustomStatusBarAndBackground({isNested = false}: CustomStatusBarAndBack
         updateStatusBarStyle();
     }, [isDisabled, theme, updateStatusBarStyle]);
 
-    if (isDisabled) {
-        return null;
-    }
-
-    return <StatusBar />;
+    return <StatusBar hidden />;
 }
 
 CustomStatusBarAndBackground.displayName = 'CustomStatusBarAndBackground';
